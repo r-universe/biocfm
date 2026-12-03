@@ -1,4 +1,10 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/biocfm/biocfm.r-universe.dev
 	branch = HEAD
+[submodule "fomo"]
+	path = fomo
+	url = https://github.com/BiocFM/fomo
+[submodule "img.matching"]
+	path = img.matching
+	url = https://github.com/BiocFM/img.matching
