@@ -2,9 +2,9 @@
 	path = .registry
 	url = https://github.com/biocfm/biocfm.r-universe.dev
 	branch = HEAD
+[submodule "Rmonia"]
+	path = Rmonia
+	url = https://github.com/BiocFM/Rmonia
 [submodule "fomo"]
 	path = fomo
 	url = https://github.com/BiocFM/fomo
-[submodule "img.matching"]
-	path = img.matching
-	url = https://github.com/BiocFM/img.matching
